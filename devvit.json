@@ -1,0 +1,1 @@
+{"$schema":"https://developers.reddit.com/schema/config-file.v1.json","name":"nebula-numbers","permissions":{"redis":true},"post":{"dir":"dist/client","entrypoints":{"default":{"entry":"game.html","height":"tall"}}},"server":{"dir":"dist/server","entry":"index.cjs"}}
